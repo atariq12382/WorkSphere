@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="WorkSphere.Api/WorkSphere.Api.csproj" />
+  <Project Path="WorkSphere.Application/WorkSphere.Application.csproj" />
+  <Project Path="WorkSphere.Domain/WorkSphere.Domain.csproj" />
+  <Project Path="WorkSphere.Infrastructure/WorkSphere.Infrastructure.csproj" />
+  <Project Path="WorkSphere.Tests/WorkSphere.Tests.csproj" />
+</Solution>
